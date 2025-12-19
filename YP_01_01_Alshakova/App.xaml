@@ -1,0 +1,10 @@
+﻿<Application
+    x:Class="YP_01_01_Alshakova.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:YP_01_01_Alshakova"
+    StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary Source="/Dictionaries/Dictionary1.xaml" />
+    </Application.Resources>
+</Application>

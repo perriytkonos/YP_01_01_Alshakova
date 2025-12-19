@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7faf087a74c146d99f66ebcebcae024a" Name="Diagram1">
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Makers" Width="1.5" PointX="0.75" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Orders" Width="1.5" PointX="3" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.PickupPoints" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Roles" Width="1.5" PointX="1.5" PointY="23.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.ShoeCategories" Width="1.5" PointX="0.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.ShoeNames" Width="1.5" PointX="0.75" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Shoes" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.ShoesOrders" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Suppliers" Width="1.5" PointX="0.75" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Units" Width="1.5" PointX="0.75" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="YP_01_01_AlshakovaModel.Users" Width="1.5" PointX="0.75" PointY="20" IsExpanded="true" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Shoes__MakerID__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Orders__OrderSta__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Orders__PickupPo__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Orders__UserID__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__ShoesOrde__Order__59FA5E80" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Users__RoleID__5BE2A6F2" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Shoes__ShoeCateg__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Shoes__ShoeNameI__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Shoes__SupplierI__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__Shoes__UnitID__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="YP_01_01_AlshakovaModel.FK__ShoesOrde__ShoeI__5AEE82B9" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,7 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <FontFamily x:Key="DefaultFontFamily">Times New Roman</FontFamily>
+    <SolidColorBrush x:Key="MainColor" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="AccentColor" Color="#00FA9A" />
+    <SolidColorBrush x:Key="AddColor" Color="#7FFF00" />
+    <SolidColorBrush x:Key="BigDiscountColor" Color="#2E8B57" />
+</ResourceDictionary>
